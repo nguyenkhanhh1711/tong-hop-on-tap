@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Ngữ pháp tiếng Anh – Cẩm nang &amp; 70 câu luyện tập</title>
+<meta name="claude:search" content="Ứng dụng ôn ngữ pháp tiếng Anh cho người Việt: cẩm nang 8 chuyên đề và 70 câu trắc nghiệm có đáp án, giải thích ngay, âm thanh đúng/sai. Giao diện lướt dọc, tím gradient kính mờ."><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#eae6ff;--bg2:#f7f5ff;--ink:#1a0f4d;--pu:#5b3df5;--mut:#5a5680;--card:rgba(255,255,255,.72);--ok:#12a36b;--no:#e5484d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg1:#1b1442;--bg2:#0f0a2b;--ink:#f1eeff;--pu:#a99bff;--mut:#b4aedb;--card:rgba(255,255,255,.08)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--bg1),var(--bg2) 40%,var(--bg1));background-color:var(--bg2);overflow-x:hidden}
+.blob{position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(90px);background:var(--pu);opacity:.18;z-index:-1;animation:fl 12s ease-in-out infinite alternate}
+.blob.b{right:-120px;top:40%;background:#c06bff;animation-delay:-5s}.blob.a{left:-140px;top:-60px}
+@keyframes fl{to{transform:translate(40px,60px) scale(1.15)}}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 18px;backdrop-filter:blur(14px);background:var(--card)}
+nav b{font-weight:800}nav b i{color:var(--pu);font-style:normal}
+.pill{background:var(--pu);color:#fff;border-radius:99px;padding:6px 14px;font-weight:600;font-size:13px;text-decoration:none;white-space:nowrap}
+.wrap{max-width:820px;margin:0 auto;padding:0 18px}
+.hero{padding:70px 0 40px;text-align:center}
+.tag{display:inline-block;border:1px solid var(--pu);color:var(--pu);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600}
+h1{font-size:clamp(34px,8vw,58px);line-height:1.08;margin:18px 0;font-weight:800}h1 em{color:var(--pu);font-style:normal}
+.hero p{color:var(--mut);max-width:560px;margin:0 auto 24px;line-height:1.6}
+.chips{display:flex;flex-direction:column;gap:12px;max-width:430px;margin:30px auto 0}
+.chip{background:var(--card);border-radius:20px;padding:14px 18px;text-align:left;box-shadow:0 8px 30px rgba(91,61,245,.15);animation:fl 6s ease-in-out infinite alternate}
+.chip:nth-child(2){animation-delay:-2s;margin:0 20px}.chip:nth-child(3){animation-delay:-4s}
+.chip.done{background:linear-gradient(90deg,#4a2fe0,#7a5cff);color:#fff;font-weight:600}
+h2{font-size:clamp(26px,5.5vw,38px);margin:60px 0 6px;font-weight:800}h2 em{color:var(--pu);font-style:normal}.sub{color:var(--mut);margin:0 0 20px}
+.card{background:var(--card);backdrop-filter:blur(10px);border-radius:24px;padding:20px;margin:0 0 16px;box-shadow:0 10px 36px rgba(91,61,245,.12)}
+.card h3{margin:0 0 10px;font-size:19px}.card h3 span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--pu);color:#fff;font-size:14px;margin-right:8px}
+.row{padding:10px 0;border-top:1px solid rgba(120,100,220,.18);line-height:1.5;font-size:15px}.row:first-of-type{border-top:0}
+.row b{color:var(--pu)}.row small{display:block;color:var(--mut);font-style:italic}
+.rv{opacity:0;transform:translateY(34px);transition:.7s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.q{scroll-margin-top:70px}.q .n{color:var(--pu);font-weight:800;font-size:13px;letter-spacing:.5px}
+.q p{font-size:17px;font-weight:600;line-height:1.5;margin:6px 0 12px}
+.o{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:2px solid transparent;border-radius:14px;padding:12px 14px;margin:8px 0;cursor:pointer;transition:.2s}
+.o:hover:not(:disabled){border-color:var(--pu);transform:translateX(4px)}.o:disabled{cursor:default}
+.o.ok{background:rgba(18,163,107,.18);border-color:var(--ok)}.o.no{background:rgba(229,72,77,.16);border-color:var(--no);animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.ex{display:none;margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(91,61,245,.1);line-height:1.5;font-size:14.5px}.ex.s{display:block;animation:pop .4s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.res{text-align:center;padding:30px}.res big{font-size:56px;font-weight:800;color:var(--pu)}
+button.r{font:inherit;border:0;background:var(--pu);color:#fff;border-radius:99px;padding:10px 22px;font-weight:600;cursor:pointer}
+footer{text-align:center;color:var(--mut);padding:40px 0 60px;font-size:13px}
+</style></head><body>
+<div class="blob a"></div><div class="blob b"></div>
+<nav><b>Ngữ<i>Pháp</i> · ôn tập</b><a class="pill" href="#quiz" id="sc">0/70 · 0 đúng</a></nav>
+<div class="wrap">
+<section class="hero"><span class="tag">✦ Ôn tập ngữ pháp</span>
+<h1>Ngữ pháp không dừng<br>ở <em>một câu.</em></h1>
+<p>Từ 6 cấu trúc câu, thì, khuyết thiếu, bị động đến điều kiện – tất cả trong một nơi, kèm 70 câu luyện tập có giải thích ngay.</p>
+<a class="pill" href="#guide">Bắt đầu đọc cẩm nang</a> <a class="pill" style="background:#12a36b" href="#quiz">Làm bài ngay</a>
+<div class="chips"><div class="chip"><b>Cẩm nang</b><br><small>8 chuyên đề cốt lõi</small></div><div class="chip">70 câu trắc nghiệm<br><small>Trộn ngẫu nhiên các chuyên đề</small></div><div class="chip done">✔ Đúng → xanh, sai → rung &amp; giải thích</div></div></section>
+<section id="guide"><h2>Cẩm nang <em>ôn tập</em></h2><p class="sub">S: chủ ngữ · V: động từ · O: tân ngữ · C: bổ ngữ · A: trạng ngữ · V0: nguyên mẫu · V2/ed: quá khứ · V3/ed: phân từ II</p><div id="g"></div></section>
+<section id="quiz"><h2>70 câu <em>trắc nghiệm</em></h2><p class="sub">Chọn một đáp án – đáp án đúng và giải thích hiện ngay.</p><div id="qs"></div>
+<div class="card res rv" id="rs"><big id="rb">–</big><p id="rt">Hoàn thành tất cả để xem kết quả.</p><button class="r" onclick="reset()">Làm lại từ đầu</button></div></section>
+<footer>Tài liệu: Cẩm nang ôn tập ngữ pháp &amp; Bài tập 70 câu</footer></div>
+<script>
+const G=[
+["6 cấu trúc câu cơ bản",[
+"S + V~Chủ ngữ + nội động từ (không cần tân ngữ).~The baby is sleeping.",
+"S + V + O~Ngoại động từ + tân ngữ trực tiếp.~She reads books every night.",
+"S + V + C~Động từ nối (be, become, look, feel, seem, taste) + tính từ/danh từ chỉ chính chủ ngữ.~The soup tastes delicious.",
+"S + V + Oi + Od~give, send, buy, teach, lend + người + vật.~He gave me a gift.",
+"S + V + O + C~make, find, keep, call, elect: bổ ngữ làm rõ trạng thái/danh tính của O.~We elected Nam class monitor.",
+"S + V + O + A~Trạng ngữ bắt buộc (nơi chốn, thời gian, cách thức).~She put the keys on the table."]],
+["6 thì cơ bản (kiểm tra mốc thời gian → dấu hiệu)",[
+"Hiện tại đơn~S + V(s/es) · don't/doesn't + V0 · Do/Does + S + V0? | Thói quen, sự thật, lịch trình. | always, usually, often, never, every day…",
+"Hiện tại tiếp diễn~S + am/is/are + V-ing | Đang xảy ra lúc nói; kế hoạch chắc chắn tương lai gần. | now, at the moment, Look!, Listen!",
+"Quá khứ đơn~S + V2/ed · didn't + V0 · Did + S + V0? | Đã xảy ra và chấm dứt. | yesterday, last night, … ago, in 2020",
+"Quá khứ tiếp diễn~S + was/were + V-ing | Đang diễn ra lúc cụ thể trong quá khứ; đang xảy ra thì có hành động xen vào. | at 8 p.m. yesterday, while, when",
+"Hiện tại hoàn thành~S + have/has + V3/ed | Từ quá khứ kéo tới hiện tại; vừa xảy ra; kinh nghiệm. | since, for, just, already, yet, ever, never, so far",
+"Quá khứ hoàn thành~S + had + V3/ed | Xảy ra trước một hành động/mốc khác trong quá khứ. | before, after, by the time, by + mốc QK"]],
+["Động từ khuyết thiếu",[
+"Quy tắc~Không chia ngôi, không dùng do/does/did; S + Modal + V0 (bị động: Modal + be + V3/ed).",
+"Can / Could~Khả năng; xin phép, nhờ vả (Could lịch sự hơn).~Could you open the door, please?",
+"May / Might~Có lẽ (30–50%, Might kém chắc hơn); May: xin phép trang trọng.~May I come in?",
+"Must vs. Have to~Must: bắt buộc chủ quan, suy đoán chắc chắn (95%). Have to: do nội quy, luật lệ.~Students have to wear uniforms.",
+"Mustn't vs. Don't have to~Mustn't: cấm tuyệt đối. Don't have to: không cần thiết.~You mustn't smoke in the hospital.",
+"Should / Ought to / Had better~Lời khuyên; had better + V0 cảnh báo mạnh hơn.~You had better hurry or you'll miss the bus."]],
+["To-V, V-ing và V0",[
+"Theo sau là To-V~want, need, hope, expect, plan, decide, promise, agree, refuse, offer, manage, afford, pretend, fail, would like. Có tân ngữ: ask, tell, advise, invite, allow, encourage + O + to V.~My mom told me to clean my room.",
+"Theo sau là V-ing~enjoy, mind, fancy, avoid, postpone, finish, give up, quit, suggest, practice, admit, deny, keep, risk; sau mọi giới từ; look forward to, be used to, can't stand, feel like.~Do you mind opening the window?",
+"Theo sau là V0~make/let + O + V0; help + O + V0/to V; would rather + V0; had better + V0.~Let him go!",
+"Nhóm đổi nghĩa~stop to V (dừng để làm) / stop V-ing (bỏ hẳn) · remember/forget to V (nhớ/quên phải làm) / V-ing (đã làm) · regret to V (tiếc phải báo) / V-ing (hối hận) · try to V (cố gắng) / V-ing (thử).~He stopped smoking last year."]],
+["Câu bị động",[
+"Công thức chung~S + be (chia thì) + V3/ed + (by O). Dùng khi nhấn mạnh đối tượng chịu tác động hoặc không rõ người làm.",
+"Hiện tại đơn / Quá khứ đơn~am/is/are + V3/ed · was/were + V3/ed.~English is spoken worldwide. · The telephone was invented by Bell in 1876.",
+"Tiếp diễn~am/is/are (was/were) + being + V3/ed.~A new school is being built.",
+"Hoàn thành~have/has (had) + been + V3/ed.~My bike has been stolen.",
+"Khuyết thiếu~modal + be + V3/ed.~This report must be finished today.",
+"Lưu ý~Trật tự: nơi chốn + by O + thời gian. Bỏ by people/someone/them khi không xác định."]],
+["Câu điều kiện",[
+"Loại 0~If + HTĐ, HTĐ — sự thật, quy luật.~If you heat ice, it melts.",
+"Loại 1~If + HTĐ, will/can/may + V0 — có thể xảy ra.~If it rains tomorrow, we will stay at home.",
+"Loại 2~If + V2/ed (be: were), would/could + V0 — trái thực tế hiện tại.~If I were you, I would accept that job.",
+"Loại 3~If + had + V3/ed, would/could + have + V3/ed — trái thực tế quá khứ.~If she had studied hard, she would have passed.",
+"Unless~Unless = If … not; sau Unless chia khẳng định.~If you don't hurry = Unless you hurry."]],
+["Liên từ & trạng từ liên kết",[
+"FANBOYS~For, And, Nor, But, Or, Yet, So — phẩy trước liên từ khi nối 2 mệnh đề độc lập.",
+"Liên từ tương quan~Both A and B (số nhiều) · Not only A but also B / Either A or B / Neither A nor B (chia theo B gần nhất).",
+"Nguyên nhân~Because/Since/As + S + V · Because of/Due to/Owing to + N/V-ing.~Because of the heavy rain, we stayed home.",
+"Nhượng bộ~Although/Though/Even though + S + V · Despite/In spite of + N/V-ing.~Despite being tired, he kept working.",
+"Trạng từ liên kết~however, therefore, moreover, otherwise: dùng dấu chấm/chấm phẩy trước, phẩy sau.~It rained; however, we went out."]],
+["Giới từ thông dụng",[
+"Thời gian IN/ON/AT~IN: năm, tháng, mùa, buổi (in 2026, in May, in the morning). ON: thứ, ngày đầy đủ, lễ có Day (on Monday, on May 5th). AT: giờ, at night/noon/weekends. on time = đúng giờ; in time = kịp giờ. Không dùng giới từ trước today, yesterday, tomorrow, next/last/this/every.",
+"Nơi chốn IN/ON/AT~IN: không gian kín, thành phố, quốc gia. ON: bề mặt, tên đường, phương tiện lớn. AT: điểm cụ thể, địa chỉ số nhà.",
+"Phương tiện~by car/bus/bike (không mạo từ) · on foot · in a car/taxi.",
+"Cụm cố định~interested in, fond of, keen on · good/bad at · famous for · different from · similar to · afraid of · proud of · apologize to sb for sth · depend on · succeed in."]]];
+const g=document.getElementById('g');
+G.forEach((s,i)=>{let h=`<div class="card rv"><h3><span>${i+1}</span>${s[0]}</h3>`;
+s[1].forEach(r=>{const p=r.split('~');h+=`<div class="row"><b>${p[0]}</b> — ${p[1]}${p[2]?`<small>${p[2]}</small>`:''}</div>`});g.innerHTML+=h+'</div>'});
+const Q=`While my mother ___ dinner in the kitchen, the phone suddenly rang.~cooked~was cooking~has cooked~is cooking~1~Quá khứ tiếp diễn: đang nấu thì điện thoại reo xen vào.
+If I ___ you, I would accept that scholarship to study abroad.~am~was~were~had been~2~Điều kiện loại 2; to be luôn là were.
+Do you mind ___ the window? It is getting stuffy.~open~to open~opening~opened~2~Sau mind dùng V-ing.
+We decided to cancel our picnic ___ the heavy rain.~because~although~because of~in spite of~2~Sau chỗ trống là cụm danh từ, nghĩa nguyên nhân → because of.
+This historic bridge ___ by a famous French architect in 1902.~built~was built~has built~was building~1~Chủ ngữ vật + mốc QK → bị động quá khứ đơn.
+You ___ touch that wire; it carries high voltage!~don't have to~mustn't~needn't~couldn't~1~Cấm đoán tuyệt đối → mustn't.
+My younger sister is very keen ___ painting landscapes.~in~at~on~for~2~Cụm cố định: be keen on.
+"The warm milk made the baby sleepy" – mẫu câu?~S + V + Oi + Od~S + V + O + C~S + V + C~S + V + O + A~1~made (V) + the baby (O) + sleepy (C chỉ trạng thái của O).
+By the time we arrived at the cinema, the film ___ for fifteen minutes.~started~has started~was starting~had started~3~By the time + QKĐ → hành động trước chia quá khứ hoàn thành.
+On the way home, Mr. Hung stopped ___ some fresh flowers.~buying~to buy~buy~bought~1~stop + to V: dừng lại để làm việc khác.
+___ she was exhausted after the long flight, she still attended the meeting.~Despite~Because~Although~However~2~Sau chỗ trống là mệnh đề, nghĩa nhượng bộ → Although.
+Unless you ___ harder, you will not pass the exam.~study~don't study~studied~will study~0~Unless = if … not; sau Unless chia khẳng định HTĐ.
+A new public library ___ in our neighborhood at the moment.~is building~is built~is being built~has been built~2~At the moment + vật → bị động hiện tại tiếp diễn.
+Our flight departs ___ 6:30 a.m. ___ Sunday morning.~in / on~at / in~at / on~on / at~2~AT + giờ; ON + thứ trong tuần.
+Listen! Someone ___ the piano so beautifully next door.~plays~is playing~played~has played~1~Dấu hiệu Listen! → hiện tại tiếp diễn.
+You ___ bring an umbrella today; it will be sunny all day.~mustn't~don't have to~shouldn't have~can't~1~Không cần thiết → don't have to.
+I am looking forward to ___ my grandparents during Tet.~visit~to visit~visiting~visited~2~look forward to + V-ing.
+Neither the manager nor the employees ___ satisfied with the new schedule.~is~was~has been~are~3~Neither…nor chia theo chủ ngữ gần nhất (employees – số nhiều).
+If she ___ earlier yesterday morning, she wouldn't have missed the first train.~left~has left~had left~would leave~2~Mệnh đề chính loại 3 → If + had V3.
+Câu nào theo mẫu S + V + C?~The chef tasted the soup carefully.~This vegetable soup tastes delicious.~She bought a new dress yesterday.~The children laughed loudly.~1~tastes là động từ nối + tính từ delicious (C).
+We ___ in this city since my father was transferred in 2018.~lived~are living~have lived~had lived~2~since + QKĐ → hiện tại hoàn thành.
+All the plastic bottles must ___ before being recycled.~clean~be cleaned~be cleaning~cleaned~1~modal + be + V3/ed.
+Remember ___ off all the lights before leaving the office.~turning~turn~to turn~turned~2~remember + to V: nhớ phải làm.
+Hoi An Ancient Town is famous ___ its well-preserved architecture.~with~for~about~of~1~Cụm cố định: famous for.
+The traffic was heavy; ___, we arrived ten minutes late.~however~therefore~although~otherwise~1~Chỉ kết quả → therefore.
+If you heat water to 100°C, it ___ into steam.~turns~would turn~turned~had turned~0~Loại 0: quy luật luôn đúng → HTĐ.
+Strict parents rarely let their children ___ out past 10 o'clock.~to stay~staying~stay~stayed~2~let + O + V0.
+The sun ___ in the east and sets in the west every day.~is rising~rises~rose~has risen~1~Sự thật hiển nhiên → HTĐ.
+You ___ better take a coat; the temperature drops at night.~would~should~had~could~2~had better + V0.
+"My uncle sent me a postcard" – vai trò của "me"?~Direct Object~Indirect Object~Subject Complement~Adverbial~1~S + V + Oi + Od: me là tân ngữ gián tiếp.
+___ being offered a high salary, he turned down the job.~Although~Because of~In spite of~Even though~2~Sau chỗ trống là V-ing, nhượng bộ → In spite of.
+At 8:00 p.m. last night, we ___ a documentary.~watched~were watching~have watched~had watched~1~Giờ cụ thể trong QK → quá khứ tiếp diễn.
+We arrived at the airport just ___ time to catch our flight!~on~at~in~by~2~in time: kịp giờ.
+We regret ___ you that your application has not been successful.~informing~inform~to inform~informed~2~regret to V: tiếc phải thông báo.
+The injured passengers ___ to the nearest hospital an hour ago.~took~were taken~have been taken~are taken~1~Bị động quá khứ đơn (an hour ago).
+If the weather ___ nice this weekend, we will go camping.~is~will be~were~had been~0~Loại 1 → mệnh đề If chia HTĐ.
+She apologized to her teacher ___ arriving late.~about~with~for~on~2~apologize to sb for sth/V-ing.
+After she ___ all her homework, she went to bed early.~finished~has finished~had finished~was finishing~2~Làm xong trước khi đi ngủ → quá khứ hoàn thành.
+You must hurry up; ___, you will miss the last bus.~however~moreover~therefore~otherwise~3~otherwise = nếu không thì.
+The lights are still on in his office. He ___ be working late tonight.~must~can't~has to~ought~0~Suy đoán chắc chắn → must.
+Câu nào chứa nội động từ (S + V)?~She opened the box slowly.~The sun shines brightly.~He bought a ticket.~They painted the wall blue.~1~shines không cần tân ngữ; brightly chỉ là trạng từ.
+My grandfather gave up ___ after forty years.~to smoke~smoke~smoking~smoked~2~give up + V-ing.
+Several ancient artifacts ___ in this cave since last month.~were discovered~have discovered~have been discovered~are discovered~2~since + vật số nhiều → bị động hiện tại hoàn thành.
+I have never been to Da Lat, ___ I am very excited about the trip.~so~but~for~or~0~Liên từ chỉ kết quả → so.
+What ___ you ___ when the earthquake struck last week?~did / do~were / doing~have / done~are / doing~1~Hành động đang diễn ra khi động đất ập tới → QK tiếp diễn.
+If Minh ___ a car, he would drive his parents to the countryside.~has~had~will have~had had~1~Mệnh đề chính loại 2 → If + QKĐ.
+I had to go to school ___ foot this morning.~by~with~in~on~3~on foot: đi bộ.
+The heavy rain prevented the team ___ practicing outdoors.~to~from~of~against~1~prevent sb from V-ing.
+___ you study with a clear plan, you will see progress.~Unless~As long as~Although~Due to~1~As long as = miễn là.
+___ I borrow your dictionary for a minute?~Must~Should~May~Would rather~2~May I + V0? xin phép lịch sự.
+"She put the flowers in a glass vase" – "in a glass vase" là?~Direct Object~Indirect Object~Object Complement~Adverbial of Place~3~S + V + O + A: trạng ngữ chỉ nơi chốn.
+This is the most exciting book that I ___ in my entire life.~read~have ever read~was reading~had read~1~So sánh nhất + have ever V3 (trải nghiệm).
+If you have a sore throat, you should try ___ warm water with honey.~drink~to drink~drinking~drank~2~try + V-ing: thử xem hiệu quả.
+The teacher explained the rule clearly ___ all students could understand it.~in order to~so that~because of~despite~1~Sau chỗ trống là mệnh đề chỉ mục đích → so that.
+All visitors ___ to wear masks in the laboratory.~require~are required~were requiring~have required~1~Quy định chung, bị động HTĐ.
+She wouldn't have failed the test if she ___ more carefully.~practiced~has practiced~had practiced~would practice~2~Loại 3 → had + V3.
+My parents are very proud ___ my brother's achievements.~of~with~in~about~0~be proud of.
+Look at those dark clouds! It ___ rain very soon.~is going to~rains~rained~was raining~0~Dự đoán có dấu hiệu rõ ràng → be going to.
+Our teacher encourages us ___ new vocabulary in real sentences.~use~using~to use~used~2~encourage + O + to V.
+Both the teacher and the students ___ excited about the trip.~is~are~was~has been~1~Both A and B → số nhiều.
+I ___ my keys somewhere, and now I can't open the door.~lose~was losing~have lost~had lost~2~Hành động QK để lại kết quả hiện tại → hiện tại hoàn thành.
+You ___ park your motorbike here; there is a "No Parking" sign.~don't have to~mustn't~needn't~might not~1~Có biển cấm → mustn't.
+They moved to a bigger house ___ they could have a room for their library.~so that~in order to~because of~although~0~Sau là mệnh đề chỉ mục đích → so that.
+The thief denied ___ the diamond ring.~to steal~steal~stealing~stolen~2~deny + V-ing.
+A lot of money ___ on repairing old roads next year.~will spend~will be spent~was spent~has been spent~1~Vật + next year → bị động tương lai đơn.
+What ___ you do if you won the first prize in the lottery?~will~would~do~did~1~Mệnh đề If QKĐ (loại 2) → would + V0.
+Life in the countryside is very different ___ life in a metropolis.~with~to~from~about~2~be different from.
+Cấu trúc câu: "The committee appointed him team leader."~S + V + Oi + Od~S + V + O + C~S + V + C~S + V + O + A~1~him (O) + team leader (C làm rõ chức vụ của O).
+Before Mr. Nam retired last year, he ___ at that school for over thirty years.~taught~has taught~had taught~is teaching~2~Xảy ra trước mốc QK (retired) → quá khứ hoàn thành.
+We couldn't reach the village ___ the bridge had been washed away.~because of~due to~because~despite~2~Sau chỗ trống là mệnh đề → because.`.split('\n').map(l=>{const p=l.split('~');return{q:p[0],o:p.slice(1,5),a:+p[5],e:p[6]}});
+let AC,ans={};
+function snd(ok){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;(ok?[660,880,1175]:[220,160]).forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=ok?'sine':'sawtooth';o.frequency.value=f;g.gain.setValueAtTime(.001,t+i*.11);g.gain.exponentialRampToValueAtTime(.2,t+i*.11+.02);g.gain.exponentialRampToValueAtTime(.001,t+i*.11+.22);o.connect(g).connect(AC.destination);o.start(t+i*.11);o.stop(t+i*.11+.25)})}catch(e){}}
+const qs=document.getElementById('qs');
+Q.forEach((x,i)=>{const d=document.createElement('div');d.className='card q rv';d.innerHTML=`<div class="n">CÂU ${i+1}</div><p>${x.q.replace(/___/g,'<u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>')}</p>`+x.o.map((t,j)=>`<button class="o" data-j="${j}"><b>${'ABCD'[j]}.</b> ${t}</button>`).join('')+`<div class="ex"></div>`;
+d.querySelectorAll('.o').forEach(b=>b.onclick=()=>pick(i,+b.dataset.j,d));qs.appendChild(d)});
+function pick(i,j,d){if(i in ans)return;const x=Q[i],ok=j==x.a;ans[i]=ok;
+d.querySelectorAll('.o').forEach((b,k)=>{b.disabled=true;if(k==x.a)b.classList.add('ok');else if(k==j)b.classList.add('no')});
+const e=d.querySelector('.ex');e.innerHTML=(ok?'✅ <b>Chính xác!</b> ':`❌ <b>Chưa đúng.</b> Đáp án: <b>${'ABCD'[x.a]}</b>. `)+x.e;e.classList.add('s');snd(ok);upd()}
+function upd(){const n=Object.keys(ans).length,c=Object.values(ans).filter(Boolean).length;document.getElementById('sc').textContent=`${n}/70 · ${c} đúng`;
+if(n==70){document.getElementById('rb').textContent=c+'/70';document.getElementById('rt').textContent=c>=56?'Xuất sắc! Bạn nắm rất chắc ngữ pháp.':c>=35?'Khá tốt! Ôn lại các câu sai ở trên nhé.':'Cố lên! Đọc lại cẩm nang rồi làm lại nhé.';document.getElementById('rs').scrollIntoView({behavior:'smooth',block:'center'})}}
+function reset(){ans={};document.querySelectorAll('.q').forEach(d=>{d.querySelectorAll('.o').forEach(b=>{b.disabled=false;b.className='o'});d.querySelector('.ex').className='ex'});document.getElementById('rb').textContent='–';document.getElementById('rt').textContent='Hoàn thành tất cả để xem kết quả.';upd();location.hash='quiz'}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script></body></html>
